@@ -694,8 +694,8 @@ These labs are educational and lab-based — they are not presented as productio
 | 04 — Branch Office Connectivity | 🟢 Completed | Beginner / Intermediate |
 | 05 — DHCP Deployment | 🟢 Completed| Beginner / Intermediate |
 | 06 — OSPF Single-Area | 🟢 Completed | Intermediate |
-| 07 — Network Access Control | 🟡 In Progress | Intermediate |
-| 08 — Internet Access with NAT | 🔵 Planned | Intermediate |
+| 07 — Network Access Control | 🟢 Completed | Intermediate |
+| 08 — Internet Access with NAT | 🟡 In Progress | Intermediate |
 | 09 — Enterprise Campus Network | 🔵 Planned | Intermediate |
 | 10 — Network Troubleshooting | 🔵 Planned | Intermediate |
 | 11 — Wireshark Traffic Analysis | 🔵 Planned | Intermediate |

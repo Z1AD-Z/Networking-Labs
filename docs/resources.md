@@ -558,15 +558,15 @@ Planned
 | 07 | EtherChannel | Planned |
 | 08 | Advanced DHCP Deployment | Planned |
 | 09 | Network Address Translation | Planned |
-| 10 | Access Control Lists | Planned |
+| 10 | Access Control Lists | Completed |
 | 11 | Advanced OSPF and Multi-Area Routing | Planned |
 | 12 | IPv6 | Planned |
 | 13 | Network Services | Planned |
 | 14 | Network Security | Planned |
 | 15 | Enterprise Network | Planned |
 
-**Completed Laboratories:** 6  
-**Planned Laboratories:** 9  
+**Completed Laboratories:** 7
+**Planned Laboratories:** 8
 **Total Laboratories:** 15
 
 # Repository Goal
